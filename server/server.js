@@ -14,6 +14,8 @@ app.use(express.json());
 app.get("/", (req, res) => {
   res.send("Api is running ...");
 });
+// Routes
+app.use("/api/posts", require("./routes/postRoutes"));
 
 app.listen(PORT, () => {
   console.log(`Server running on port http://localhost:${PORT}`);
